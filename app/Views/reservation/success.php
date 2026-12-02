@@ -1,0 +1,2 @@
+<?php use App\Core\View; ?>
+<section class="success-card"><div class="success-icon">✓</div><p class="eyebrow">SIKERES BEKÜLDÉS</p><h1>Köszönjük a foglalási kérelmed!</h1><p>A kérésed függőben státuszban van. A recepció ellenőrzi és jóváhagyja.</p><div class="code-box"><small>FOGLALÁSI KÓD</small><strong><?= View::e($code) ?></strong></div><p class="hint">Jegyezd fel a kódot. Automatikus e-mail visszaigazolás ebben a verzióban még nincs.</p><a class="btn" href="<?= View::url('') ?>">Vissza a főoldalra</a></section>
